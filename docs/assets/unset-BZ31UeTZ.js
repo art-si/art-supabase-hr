@@ -1,0 +1,1 @@
+import{n as e}from"./omit-CwqzrkLo.js";function t(t,n){return t==null||e(t,n)}export{t};

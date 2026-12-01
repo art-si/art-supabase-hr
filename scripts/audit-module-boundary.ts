@@ -28,16 +28,10 @@ for (const requiredPath of [
   }
 }
 
-function collectSourceFiles(target: string): string[] {
-  if (!existsSync(target)) return []
-  if (!statSync(target).isDirectory()) return [target]
-  return readdirSync(target, { withFileTypes: true }).flatMap((entry) =>
-    collectSourceFiles(path.join(target, entry.name))
-  )
-}
-
-for (const filePath of collectSourceFiles(sourceRoot)) {
-  if (!sourceExtensions.has(path.extname(filePath))) continue
+for (const entry of readdirSync(sourceRoot, { recursive: true, withFileTypes: true })) {
+  if (!sourceExtensions.has(path.extname(entry.name))) continue
+  const filePath = path.join(entry.parentPath, entry.name)
+  if (!entry.isFile() && !statSync(filePath, { throwIfNoEntry: false })?.isFile()) continue
   const source = readFileSync(filePath, 'utf8')
   if (/@\/(?:views|api)\/(?:finance|fms|hr|smis|tms|vms)(?:['"/])/.test(source)) {
     violations.push(`${path.relative(repositoryRoot, filePath)} 直接引用了其他业务仓前端源码`)
