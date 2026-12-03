@@ -216,7 +216,7 @@
         'onUpdate:selectedData': ($event: typeof selections.employee) => {
           selections.employee = $event
         },
-        tenantId: form.value.model.tenantId,
+        tenantId: formModel.tenantId,
         apiFn: fetchLifecycleEmployeeSelector,
         displayFields: [],
         placeholder: '请选择生命周期事项员工'
@@ -266,7 +266,7 @@
         'onUpdate:selectedData': ($event: typeof selections.owner) => {
           selections.owner = $event
         },
-        tenantId: form.value.model.tenantId,
+        tenantId: formModel.tenantId,
         apiFn: fetchLifecycleEmployeeSelector,
         displayFields: [],
         placeholder: '请选择事项或任务负责人'
@@ -281,7 +281,7 @@
         'onUpdate:selectedData': ($event: typeof selections.buddy) => {
           selections.buddy = $event
         },
-        tenantId: form.value.model.tenantId,
+        tenantId: formModel.tenantId,
         apiFn: fetchLifecycleEmployeeSelector,
         displayFields: [],
         placeholder: '请选择入职伙伴（可选）'
@@ -338,7 +338,7 @@
         'onUpdate:selectedData': ($event: typeof selections.owner) => {
           selections.owner = $event
         },
-        tenantId: form.value.model.tenantId,
+        tenantId: formModel.tenantId,
         apiFn: fetchLifecycleEmployeeSelector,
         displayFields: [],
         placeholder: '请选择事项或任务负责人'

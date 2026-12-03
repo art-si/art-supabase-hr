@@ -9,6 +9,18 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - vue-router@5.4.0
 overrides:
+  'minimatch@>=10 <11.0.8': 11.0.10
+  '@fast-csv/parse@4.3.1': 4.3.6
+  '@ljheee/xmind-parser>@xmldom/xmldom': 0.9.12
+  'bl@>=4 <4.0.3': 4.1.0
+  'brace-expansion@>=1 <1.1.21': 1.1.21
+  'dompurify@>=3 <3.4.17': 3.5.0
+  'exceljs>uuid': 11.1.1
+  'fast-csv@4.3.1': 4.3.6
+  'fast-xml-parser@>=5 <5.12.1': 5.12.1
+  'follow-redirects@>=1 <1.16.2': 1.16.3
+  'source-map-js@>=1 <1.2.2': 1.2.3
+  'ws@>=8 <8.23.0': 8.23.1
   '@vue/compiler-sfc': 3.5.43
   element-plus: 2.14.7
   pinia: 4.0.3

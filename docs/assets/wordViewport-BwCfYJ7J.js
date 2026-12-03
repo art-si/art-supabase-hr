@@ -1,0 +1,1 @@
+function e(e){return Number.isFinite(e)&&e>0}function t(e,t,n){return Math.min(n,Math.max(t,e))}function n(t,n){let r=n.viewportWidth??t.clientWidth,i=n.viewportHeight??t.clientHeight;return[r,i,t.clientWidth,t.clientHeight].every(e)?{width:r,height:i}:null}export{e as n,n as r,t};

@@ -238,7 +238,7 @@
         'onUpdate:selectedData': ($event: typeof employeeSelection.value) => {
           employeeSelection.value = $event
         },
-        tenantId: form.value.model.tenantId,
+        tenantId: formModel.tenantId,
         apiFn: fetchAttendanceEmployeeSelector,
         displayFields: [],
         placeholder: '请选择排班或考勤员工'
@@ -284,7 +284,7 @@
         'onUpdate:selectedData': ($event: typeof employeeSelection.value) => {
           employeeSelection.value = $event
         },
-        tenantId: form.value.model.tenantId,
+        tenantId: formModel.tenantId,
         apiFn: fetchAttendanceEmployeeSelector,
         displayFields: [],
         placeholder: '请选择排班或考勤员工'
