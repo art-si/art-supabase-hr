@@ -26,7 +26,7 @@
     "check": "pnpm boundary:audit && pnpm ui:audit && pnpm typecheck && pnpm lint && pnpm stylelint && pnpm test:unit"
   },
   "dependencies": {
-    "art-supabase-pro": "https://gitee.com/art-si/art-supabase-pro/repository/archive/fa1697b335f2357ea461722b4166a8f03ac2ef7a.tar.gz"
+    "art-supabase-pro": "https://gitee.com/art-si/art-supabase-pro/repository/archive/11d774db1a9b956444923e96cc70a89af517e543.tar.gz"
   },
   "peerDependencies": {
     "@vueuse/core": "^15.0.0",

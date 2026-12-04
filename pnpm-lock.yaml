@@ -33,8 +33,8 @@ importers:
         specifier: ^15.0.0
         version: 15.0.0(vue@3.5.46(typescript@6.0.3))
       art-supabase-pro:
-        specifier: https://gitee.com/art-si/art-supabase-pro/repository/archive/fa1697b335f2357ea461722b4166a8f03ac2ef7a.tar.gz
-        version: https://gitee.com/art-si/art-supabase-pro/repository/archive/fa1697b335f2357ea461722b4166a8f03ac2ef7a.tar.gz(@floating-ui/dom@1.8.0)(@nuxt/kit@4.5.2(magic-string@1.4.3)(rolldown@1.3.4)(unplugin@3.4.0(esbuild@0.28.2)(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)(yaml@2.9.0))))(@tiptap/extension-list@3.31.4(@tiptap/core@3.31.4(@tiptap/pm@3.31.4))(@tiptap/pm@3.31.4))(@tiptap/extensions@3.31.4(@tiptap/core@3.31.4(@tiptap/pm@3.31.4))(@tiptap/pm@3.31.4))(@tiptap/pm@3.31.4)(@types/sortablejs@1.15.9)(@vue/compiler-sfc@3.5.46)(antlr4ng-cli@1.0.7)(core-js@3.50.0)(debug@4.4.3(supports-color@10.2.2))(esbuild@0.28.2)(jszip@3.10.2)(pdf-lib@1.17.1)(rolldown@1.3.4)(snappyjs@0.7.0)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)(yaml@2.9.0))
+        specifier: https://gitee.com/art-si/art-supabase-pro/repository/archive/11d774db1a9b956444923e96cc70a89af517e543.tar.gz
+        version: https://gitee.com/art-si/art-supabase-pro/repository/archive/11d774db1a9b956444923e96cc70a89af517e543.tar.gz(@floating-ui/dom@1.8.0)(@nuxt/kit@4.5.2(magic-string@1.4.3)(rolldown@1.3.4)(unplugin@3.4.0(esbuild@0.28.2)(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)(yaml@2.9.0))))(@tiptap/extension-list@3.31.4(@tiptap/core@3.31.4(@tiptap/pm@3.31.4))(@tiptap/pm@3.31.4))(@tiptap/extensions@3.31.4(@tiptap/core@3.31.4(@tiptap/pm@3.31.4))(@tiptap/pm@3.31.4))(@tiptap/pm@3.31.4)(@types/sortablejs@1.15.9)(@vue/compiler-sfc@3.5.46)(antlr4ng-cli@1.0.7)(core-js@3.50.0)(debug@4.4.3(supports-color@10.2.2))(esbuild@0.28.2)(jszip@3.10.2)(pdf-lib@1.17.1)(rolldown@1.3.4)(snappyjs@0.7.0)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)(yaml@2.9.0))
       dayjs:
         specifier: ^1.11.23
         version: 1.11.23
@@ -1952,8 +1952,8 @@ packages:
   array-flatten@3.0.0:
     resolution: {integrity: sha512-zPMVc3ZYlGLNk4mpK1NzP2wg0ml9t7fUgDsayR5Y5rSzxQilzR9FGu/EH2jQOcKSAeAfWeylyW8juy3OkWRvNA==}
 
-  art-supabase-pro@https://gitee.com/art-si/art-supabase-pro/repository/archive/fa1697b335f2357ea461722b4166a8f03ac2ef7a.tar.gz:
-    resolution: {integrity: sha512-NJwYq3bFHa5TDzWyh4hXh9LyC5CDKfgr7Z4GXi0jFDujD8I3V87ciddyQ1UOpBPrdF8lenyUgoKG5Y78oHa2HA==, tarball: https://gitee.com/art-si/art-supabase-pro/repository/archive/fa1697b335f2357ea461722b4166a8f03ac2ef7a.tar.gz}
+  art-supabase-pro@https://gitee.com/art-si/art-supabase-pro/repository/archive/11d774db1a9b956444923e96cc70a89af517e543.tar.gz:
+    resolution: {integrity: sha512-GcJf2eKo70wmuUBJk2sjj3/zY/TanPmzEnvGe1SQKI2UJEUeMD8q9rNwy5V5Z16Ezbz8VD/up6X+U26HoD+ZMg==, tarball: https://gitee.com/art-si/art-supabase-pro/repository/archive/11d774db1a9b956444923e96cc70a89af517e543.tar.gz}
     version: 1.1.2
     engines: {node: '>=22.13.0', pnpm: '>=11.28.2'}
 
@@ -6464,7 +6464,7 @@ snapshots:
 
   array-flatten@3.0.0: {}
 
-  art-supabase-pro@https://gitee.com/art-si/art-supabase-pro/repository/archive/fa1697b335f2357ea461722b4166a8f03ac2ef7a.tar.gz(@floating-ui/dom@1.8.0)(@nuxt/kit@4.5.2(magic-string@1.4.3)(rolldown@1.3.4)(unplugin@3.4.0(esbuild@0.28.2)(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)(yaml@2.9.0))))(@tiptap/extension-list@3.31.4(@tiptap/core@3.31.4(@tiptap/pm@3.31.4))(@tiptap/pm@3.31.4))(@tiptap/extensions@3.31.4(@tiptap/core@3.31.4(@tiptap/pm@3.31.4))(@tiptap/pm@3.31.4))(@tiptap/pm@3.31.4)(@types/sortablejs@1.15.9)(@vue/compiler-sfc@3.5.46)(antlr4ng-cli@1.0.7)(core-js@3.50.0)(debug@4.4.3(supports-color@10.2.2))(esbuild@0.28.2)(jszip@3.10.2)(pdf-lib@1.17.1)(rolldown@1.3.4)(snappyjs@0.7.0)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)(yaml@2.9.0)):
+  art-supabase-pro@https://gitee.com/art-si/art-supabase-pro/repository/archive/11d774db1a9b956444923e96cc70a89af517e543.tar.gz(@floating-ui/dom@1.8.0)(@nuxt/kit@4.5.2(magic-string@1.4.3)(rolldown@1.3.4)(unplugin@3.4.0(esbuild@0.28.2)(rolldown@1.3.4)(vite@8.4.1(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)(yaml@2.9.0))))(@tiptap/extension-list@3.31.4(@tiptap/core@3.31.4(@tiptap/pm@3.31.4))(@tiptap/pm@3.31.4))(@tiptap/extensions@3.31.4(@tiptap/core@3.31.4(@tiptap/pm@3.31.4))(@tiptap/pm@3.31.4))(@tiptap/pm@3.31.4)(@types/sortablejs@1.15.9)(@vue/compiler-sfc@3.5.46)(antlr4ng-cli@1.0.7)(core-js@3.50.0)(debug@4.4.3(supports-color@10.2.2))(esbuild@0.28.2)(jszip@3.10.2)(pdf-lib@1.17.1)(rolldown@1.3.4)(snappyjs@0.7.0)(supports-color@10.2.2)(typescript@6.0.3)(vite@8.4.1(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.7.0)(sass-embedded@1.105.1)(sass@1.105.1)(tsx@4.23.15)(yaml@2.9.0)):
     dependencies:
       '@cloudbase/js-sdk': 3.10.3
       '@element-plus/icons-vue': 2.3.2(vue@3.5.46(typescript@6.0.3))
