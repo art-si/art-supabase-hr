@@ -1,0 +1,1 @@
+import{H as e,S as t,p as n}from"./runtime-core.esm-bundler-D22opnSH.js";import{t as r}from"./art-section-card-DnF9S-hL.js";var i=t({__name:`index`,setup(t){return(t,i)=>(e(),n(r,{title:`工作台`,empty:``,"empty-title":`暂无可访问的业务菜单`,"empty-description":`你已登录。如需使用业务功能，请联系管理员开通相应权限。`}))}});export{i as default};

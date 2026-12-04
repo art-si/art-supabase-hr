@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/print-mask-B95jcLB5.js","assets/messages-DAUiYgM3.js","assets/printMask-CQXvgwQr.js"])))=>i.map(i=>d[i]);
+import{r as e}from"./rolldown-runtime-DUjHZjTj.js";import{t}from"./preload-helper-CU3mMTsW.js";var n=e({openFileViewerPrintMaskDesignerAsync:()=>r}),r=async e=>{let{openFileViewerPrintMaskDesigner:n}=await t(async()=>{let{openFileViewerPrintMaskDesigner:e}=await import(`./print-mask-B95jcLB5.js`);return{openFileViewerPrintMaskDesigner:e}},__vite__mapDeps([0,1,2]));return n(e)};export{n as t};

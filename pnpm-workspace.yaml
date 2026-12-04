@@ -21,12 +21,10 @@ overrides:
   'follow-redirects@>=1 <1.16.2': 1.16.3
   'source-map-js@>=1 <1.2.2': 1.2.3
   'ws@>=8 <8.23.0': 8.23.1
-  '@vue/compiler-sfc': 3.5.43
-  element-plus: 2.14.7
+  '@vue/compiler-sfc': 3.5.46
+  element-plus: 2.14.9
   pinia: 4.0.3
-  vue: 3.5.43
+  vue: 3.5.46
   vue-router: 5.4.0
   '@tiptap/vue-3@3.31.0>@tiptap/extension-floating-menu': 3.31.0
   'unplugin-element-plus>unplugin': 3.4.0
-patchedDependencies:
-  element-plus@2.14.7: patches/element-plus@2.14.7.patch
