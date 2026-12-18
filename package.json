@@ -26,20 +26,10 @@
     "check": "pnpm boundary:audit && pnpm ui:audit && pnpm typecheck && pnpm lint && pnpm stylelint && pnpm test:unit"
   },
   "dependencies": {
-    "art-supabase-pro": "https://gitee.com/art-si/art-supabase-pro/repository/archive/8ab3358346b78eda04ce7294ce9db9782f005558.tar.gz"
-  },
-  "peerDependencies": {
-    "@vueuse/core": "^15.0.0",
-    "dayjs": "^1.11.23",
-    "element-plus": "^2.14.7",
-    "lodash-es": "^4.18.1",
-    "pinia": "^4.0.3",
-    "vue": "^3.5.43",
-    "vue-router": "^5.4.0"
+    "art-supabase-pro": "https://gitee.com/art-si/art-supabase-pro/repository/archive/640e2c3ff437fc4fea965da86aac9361b5eee071.tar.gz"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@tailwindcss/vite": "^4.3.3",
     "@types/lodash-es": "^4.17.12",
     "@types/node": "^26.6.5",
     "@vitejs/plugin-vue": "^6.1.1",
